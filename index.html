@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Oferta Especial: Combo Manejo de Pintinhos + Manejo de Elite com 35% de desconto">
+    <meta name="theme-color" content="#0f172a">
+    <title>ÚLTIMA CHANCE: COMBO COMPLETO DE MANEJO - DESCONTO ESPECIAL 35%</title>
+    <style>
+        /* Estilos de Alto Contraste e Urgência */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #0f172a;
+            color: #fff;
+            line-height: 1.6;
+            position: relative;
+            padding-top: 60px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Minimalista */
+        header {
+            background-color: #0f172a;
+            padding: 15px 0;
+            text-align: center;
+            border-bottom: 3px solid #ef4444;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            color: #f97316;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #ef4444;
+            border-radius: 999px;
+            padding: 10px 20px;
+            margin-bottom: 30px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #fff;
+            text-transform: uppercase;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(239, 68, 68, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+            }
+        }
+
+        h1 {
+            font-size: clamp(28px, 6vw, 48px);
+            font-weight: 900;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            text-transform: uppercase;
+        }
+
+        .highlight-red {
+            color: #ef4444;
+        }
+
+        .highlight-orange {
+            color: #f97316;
+        }
+
+        .subtitle {
+            font-size: clamp(16px, 4vw, 22px);
+            color: #d1d5db;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* Seção de Conteúdo */
+        .content-section {
+            padding: 40px 0;
+            background-color: #1e293b;
+            border-top: 1px solid #f97316;
+            border-bottom: 1px solid #f97316;
+        }
+
+        h2 {
+            font-size: clamp(24px, 5vw, 36px);
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #f97316;
+        }
+
+        /* Seção de Ebooks */
+        .ebook-section {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .ebook-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: flex-start;
+        }
+
+        .ebook-item {
+            flex: 1;
+            min-width: 250px;
+            max-width: 300px;
+        }
+
+        .ebook-frame {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            padding: 2px;
+            background: linear-gradient(135deg, #d4af37 0%, #b8960d 100%);
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 -2px 5px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+            .ebook-frame:hover {
+                transform: translateY(-10px) scale(1.02);
+                box-shadow: 0 25px 50px rgba(212, 175, 55, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 -2px 5px rgba(0, 0, 0, 0.4);
+            }
+
+            .ebook-frame img {
+                width: 100%;
+                height: auto;
+                display: block;
+                border-radius: 8px;
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+                max-height: 350px;
+                object-fit: cover;
+            }
+
+        .ebook-title {
+            font-size: 16px;
+            font-weight: 900;
+            color: #f97316;
+            margin-top: 15px;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        /* Price Box */
+        .price-box {
+            background: #0f172a;
+            border: 5px solid #ef4444;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 50px;
+            box-shadow: 0 0 30px rgba(239, 68, 68, 0.5);
+        }
+
+            .price-box .original-price {
+                font-size: 20px;
+                color: #d1d5db;
+                text-decoration: line-through;
+                margin-bottom: 10px;
+            }
+
+            .price-box .discount-label {
+                display: inline-block;
+                background: #ef4444;
+                color: white;
+                padding: 8px 16px;
+                border-radius: 5px;
+                font-weight: 900;
+                font-size: 18px;
+                margin-bottom: 20px;
+            }
+
+            .price-box .final-price {
+                font-size: clamp(48px, 10vw, 72px);
+                font-weight: 900;
+                color: #f97316;
+                line-height: 1;
+                margin-bottom: 30px;
+            }
+
+                .price-box .final-price small {
+                    font-size: clamp(20px, 5vw, 30px);
+                    font-weight: 400;
+                    color: #fff;
+                }
+
+        /* Timer */
+        .timer-wrapper {
+            background: #000;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            border: 2px solid #f97316;
+            overflow-x: auto;
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            min-width: 100%;
+        }
+
+        .timer-box {
+            padding: 10px;
+            min-width: 50px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .timer-value {
+            font-size: clamp(28px, 6vw, 40px);
+            font-weight: 900;
+            color: #f97316;
+            line-height: 1;
+        }
+
+        .timer-label {
+            font-size: 11px;
+            color: #9ca3af;
+            margin-top: 5px;
+            text-transform: uppercase;
+        }
+
+        .timer-separator {
+            font-size: clamp(28px, 6vw, 40px);
+            font-weight: 900;
+            color: #f97316;
+            align-self: center;
+            flex-shrink: 0;
+        }
+
+        /* CTA Button */
+        .btn {
+            background: linear-gradient(to right, #f97316, #ea580c);
+            color: white;
+            border: none;
+            padding: 18px 30px;
+            border-radius: 8px;
+            font-weight: 900;
+            cursor: pointer;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: block;
+            width: 100%;
+            font-size: clamp(18px, 4vw, 28px);
+            text-transform: uppercase;
+        }
+
+            .btn:hover {
+                transform: scale(1.02);
+                box-shadow: 0 0 40px rgba(249, 115, 22, 0.8);
+            }
+
+            .btn:active {
+                transform: scale(0.98);
+            }
+
+        /* Garantia */
+        .guarantee-text {
+            font-size: 14px;
+            color: #d1d5db;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .footer-text {
+            color: #6b7280;
+            font-size: 12px;
+        }
+
+        /* Barra Flutuante Superior */
+        .floating-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to right, #ef4444, #b91c1c);
+            color: white;
+            padding: 10px 15px;
+            text-align: center;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .floating-bar-text {
+            flex: 1;
+            font-size: clamp(12px, 2.5vw, 16px);
+            font-weight: 700;
+            text-transform: uppercase;
+            min-width: 200px;
+        }
+
+        .floating-bar-cta {
+            background: white;
+            color: #ef4444;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-weight: 900;
+            cursor: pointer;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: all 0.3s ease;
+            font-size: 12px;
+            flex-shrink: 0;
+        }
+
+            .floating-bar-cta:hover {
+                transform: scale(1.05);
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+            }
+
+        /* Seção de Motivos em Grid */
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .reason-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .reason-icon {
+            font-size: 28px;
+            flex-shrink: 0;
+            min-width: 40px;
+        }
+
+        .reason-content {
+            flex: 1;
+        }
+
+            .reason-content strong {
+                color: #f97316;
+                display: block;
+                margin-bottom: 5px;
+                font-size: 15px;
+            }
+
+            .reason-content p {
+                color: #d1d5db;
+                font-size: 14px;
+                margin: 0;
+            }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            body {
+                padding-top: 80px;
+            }
+
+            .hero {
+                padding: 40px 0;
+            }
+
+            .ebook-container {
+                gap: 15px;
+            }
+
+            .ebook-item {
+                min-width: 200px;
+                max-width: 250px;
+            }
+
+            .price-box {
+                padding: 20px;
+            }
+
+            .floating-bar {
+                flex-direction: column;
+                gap: 8px;
+                padding: 8px 10px;
+            }
+
+            .floating-bar-text {
+                font-size: 12px;
+                min-width: auto;
+            }
+
+            .floating-bar-cta {
+                width: 100%;
+                padding: 10px 15px;
+            }
+
+            .reasons-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .content-section {
+                padding: 30px 0;
+            }
+
+            .ebook-section {
+                padding: 30px 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding-top: 90px;
+            }
+
+            .floating-bar {
+                padding: 6px 8px;
+            }
+
+            .floating-bar-text {
+                font-size: 11px;
+            }
+
+            .floating-bar-cta {
+                font-size: 11px;
+                padding: 6px 12px;
+            }
+
+            .badge {
+                font-size: 12px;
+                padding: 8px 15px;
+            }
+
+            .ebook-item {
+                min-width: 180px;
+                max-width: 220px;
+            }
+
+            .price-box {
+                padding: 15px;
+            }
+
+            .btn {
+                padding: 15px 20px;
+            }
+        }
+
+        /* Otimizações para conexão lenta */
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Reduz animações em dispositivos com preferência por movimento reduzido */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Barra Flutuante Superior -->
+    <div class="floating-bar">
+        <span class="floating-bar-text">⚠️ SEUS PINTINHOS ESTÃO MORRENDO ENQUANTO VOCÊ LÊ ISSO. APRENDA COMO SALVAR AGORA.</span>
+        <a href="#oferta" class="floating-bar-cta">QUERO AGORA</a>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">OFERTA EXCLUSIVA DE ELITE</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="badge">🚨 ÚLTIMA CHANCE. OFERTA EXPIRA EM POUCO TEMPO.</div>
+            <h1>
+                <span class="highlight-red">VOCÊ RECUSOU A PRIMEIRA OFERTA.</span><br>
+                AGORA ESTOU TE OFERECENDO MUITO MAIS POR MUITO MENOS
+            </h1>
+            <p class="subtitle">
+                Você disse não ao Manejo de Pintinhos. Entendo. Mas agora estou oferecendo algo <span class="highlight-orange">IRRECUSÁVEL: o combo completo com 35% de desconto.</span>
+            </p>
+            <a href="#oferta" class="btn" style="background: linear-gradient(to right, #ef4444, #b91c1c);">
+                QUERO A OFERTA ESPECIAL
+            </a>
+        </div>
+    </section>
+
+    <!-- Seção de Ebooks -->
+    <section class="ebook-section">
+        <div class="container">
+            <h2 style="margin-bottom: 50px;">O Que Você Vai Receber</h2>
+            <div class="ebook-container">
+                <div class="ebook-item">
+                    <div class="ebook-frame">
+                        <img src="capadospintinhos.png" alt="Capa - Manejo de Pintinhos" loading="lazy">
+                    </div>
+                    <div class="ebook-title">Manejo de Pintinhos</div>
+                    <p style="color: #d1d5db; margin-top: 15px; font-size: 14px;">
+                        O guia completo para criar pintinhos com taxa de sobrevivência acima de 95%. Aprenda temperatura ideal, alimentação estratégica, higiene preventiva e como identificar problemas nos primeiros sinais.
+                    </p>
+                </div>
+
+                <div class="ebook-item">
+                    <div class="ebook-frame">
+                        <img src="capamanejo.png" alt="Capa - Manejo de Elite de Galinhas" loading="lazy">
+                    </div>
+                    <div class="ebook-title">Manejo de Elite de Galinhas</div>
+                    <p style="color: #d1d5db; margin-top: 15px; font-size: 14px;">
+                        A filosofia de excelência na avicultura. Infraestrutura perfeita, higiene rigorosa, nutrição estratégica, rotinas diárias que garantem galinhas saudáveis, produtivas e livres de doenças.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Conteúdo -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Por que você está perdendo dinheiro SEM essas duas ferramentas?</h2>
+            <div class="reasons-grid">
+                <div class="reason-item">
+                    <div class="reason-icon">💀</div>
+                    <div class="reason-content">
+                        <strong>Sem o Manejo de Pintinhos</strong>
+                        <p>Seus pintinhos morrem nos primeiros dias. Taxa de mortalidade de 20-40% é comum entre criadores desatentos.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <div class="reason-icon">🏥</div>
+                    <div class="reason-content">
+                        <strong>Sem o Manejo de Elite</strong>
+                        <p>Suas galinhas adultas produzem menos, ficam doentes, e você gasta uma fortuna em medicamentos.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <div class="reason-icon">⭐</div>
+                    <div class="reason-content">
+                        <strong>Juntos: Sucesso Garantido</strong>
+                        <p>Você cria galinhas SAUDÁVEIS desde o primeiro dia até a produção máxima. Sem perdas. Sem surpresas.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <div class="reason-icon">💎</div>
+                    <div class="reason-content">
+                        <strong>O Segredo da Excelência</strong>
+                        <p>A excelência começa com os pintinhos. Se você errar ali, nunca vai recuperar. Se acertar, você tem ouro nas mãos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Preço -->
+    <section class="hero">
+        <div class="container">
+            <div id="oferta" class="price-box">
+                <p style="font-size: 18px; color: #d1d5db; margin-bottom: 20px;">
+                    <strong>Valor individual dos ebooks:</strong>
+                </p>
+                <p style="font-size: 16px; color: #d1d5db; margin-bottom: 30px;">
+                    Manejo de Pintinhos: R$ 54,90 + Manejo de Elite: R$ 64,90 = <span style="color: #f97316; font-weight: 900;">R$ 119,80</span>
+                </p>
+
+                <div class="original-price">R$ 119,80</div>
+                <div class="discount-label">-35% DE DESCONTO</div>
+
+                <div class="final-price">
+                    R$ 77,87<small>/combo</small>
+                </div>
+
+                <p style="font-size: 16px; color: #d1d5db; margin-bottom: 30px;">
+                    <strong>Você economiza R$ 41,93 nesta oferta especial, e praticamente o valor de um ebook individual, isso e muito bom</strong>
+                </p>
+
+                <div class="timer-wrapper">
+                    <div class="timer">
+                        <div class="timer-box">
+                            <div class="timer-value" id="hours">02</div>
+                            <div class="timer-label">Horas</div>
+                        </div>
+                        <div class="timer-separator">:</div>
+                        <div class="timer-box">
+                            <div class="timer-value" id="minutes">45</div>
+                            <div class="timer-label">Min</div>
+                        </div>
+                        <div class="timer-separator">:</div>
+                        <div class="timer-box">
+                            <div class="timer-value" id="seconds">30</div>
+                            <div class="timer-label">Seg</div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn" onclick="alert('Redirecionando para checkout...')">
+                    GARANTIR MEU ACESSO AGORA
+                </button>
+
+                <p class="guarantee-text">
+                    ✓ Acesso imediato aos dois ebooks<br>
+                    ✓ Garantia de satisfação ou devolução<br>
+                    ✓ Suporte direto para dúvidas
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Prova Social -->
+    <section class="content-section">
+        <div class="container">
+            <h2>Por Que Essa Oferta É Tão Especial?</h2>
+            <div class="reasons-grid">
+                <div class="reason-item">
+                    <div class="reason-icon">✅</div>
+                    <div class="reason-content">
+                        <strong>Você já conhece o valor</strong>
+                        <p>Se você chegou até aqui, é porque sabe que o Manejo de Pintinhos é essencial para sua criação.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <div class="reason-icon">🔗</div>
+                    <div class="reason-content">
+                        <strong>Agora está completo</strong>
+                        <p>Adicionamos o Manejo de Elite para você ter a jornada COMPLETA do pintinho até a galinha produtiva.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <div class="reason-icon">💰</div>
+                    <div class="reason-content">
+                        <strong>O preço é irrecusável</strong>
+                        <p>35% de desconto, voce não vai mais encontrar isso de novo.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <div class="reason-icon">⏰</div>
+                    <div class="reason-content">
+                        <strong>Esta é a última chance</strong>
+                        <p>Essa oferta especial é APENAS para quem recusou a primeira vez. Depois disso, volta ao preço normal.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <div class="reason-icon">⚡</div>
+                    <div class="reason-content">
+                        <strong>Você economiza tempo</strong>
+                        <p>Não precisa aprender em dois momentos diferentes. Aprende tudo agora, implementa tudo agora.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <div class="reason-icon">🛡️</div>
+                    <div class="reason-content">
+                        <strong>Proteção total do seu plantel</strong>
+                        <p>Desde o primeiro dia do pintinho até a produção máxima das galinhas, você terá o conhecimento para evitar perdas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">
+                © 2024 Galos Mura Brasil. Todos os direitos reservados.<br>
+                Esta é uma oferta especial e limitada. Aproveite enquanto disponível.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Timer simples
+        function updateTimer() {
+            let hours = parseInt(document.getElementById('hours').textContent);
+            let minutes = parseInt(document.getElementById('minutes').textContent);
+            let seconds = parseInt(document.getElementById('seconds').textContent);
+
+            if (seconds > 0) {
+                seconds--;
+            } else if (minutes > 0) {
+                minutes--;
+                seconds = 59;
+            } else if (hours > 0) {
+                hours--;
+                minutes = 59;
+                seconds = 59;
+            }
+
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        setInterval(updateTimer, 1000);
+
+        // Smooth scroll para o botão de oferta
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
