@@ -291,6 +291,44 @@
                 transform: scale(0.98);
             }
 
+        /* Botão de Recusa */
+        .btn-refuse {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 16px;
+            color: #d1d5db;
+            text-decoration: underline;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+            .btn-refuse:hover {
+                color: #ef4444;
+            }
+
+        /* Mensagem de Sucesso/Recusa */
+        .success-message {
+            display: none; /* Inicialmente oculto */
+            padding: 50px 20px;
+            text-align: center;
+            background-color: #1e293b;
+            border-radius: 10px;
+            margin-top: 50px;
+            border: 2px solid #f97316;
+        }
+
+            .success-message h2 {
+                color: #f97316;
+                font-size: 32px;
+                margin-bottom: 15px;
+            }
+
+            .success-message p {
+                font-size: 18px;
+                color: #d1d5db;
+            }
+
         /* Garantia */
         .guarantee-text {
             font-size: 14px;
@@ -361,143 +399,56 @@
         .reasons-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
-            max-width: 1000px;
-            margin: 0 auto;
+            gap: 30px;
+            margin-top: 30px;
         }
 
         .reason-item {
             display: flex;
-            gap: 15px;
             align-items: flex-start;
+            gap: 15px;
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #f97316;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
         }
 
         .reason-icon {
-            font-size: 28px;
+            font-size: 30px;
             flex-shrink: 0;
-            min-width: 40px;
         }
 
-        .reason-content {
-            flex: 1;
+        .reason-content strong {
+            display: block;
+            font-size: 18px;
+            color: #f97316;
+            margin-bottom: 5px;
         }
 
-            .reason-content strong {
-                color: #f97316;
-                display: block;
+        .reason-content p {
+            font-size: 14px;
+            color: #d1d5db;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            .floating-bar {
+                flex-direction: column;
+                padding: 10px;
+            }
+
+            .floating-bar-text {
                 margin-bottom: 5px;
-                font-size: 15px;
-            }
-
-            .reason-content p {
-                color: #d1d5db;
-                font-size: 14px;
-                margin: 0;
-            }
-
-        /* Responsivo */
-        @media (max-width: 768px) {
-            body {
-                padding-top: 80px;
-            }
-
-            .hero {
-                padding: 40px 0;
             }
 
             .ebook-container {
-                gap: 15px;
-            }
-
-            .ebook-item {
-                min-width: 200px;
-                max-width: 250px;
-            }
-
-            .price-box {
-                padding: 20px;
-            }
-
-            .floating-bar {
                 flex-direction: column;
-                gap: 8px;
-                padding: 8px 10px;
-            }
-
-            .floating-bar-text {
-                font-size: 12px;
-                min-width: auto;
-            }
-
-            .floating-bar-cta {
-                width: 100%;
-                padding: 10px 15px;
-            }
-
-            .reasons-grid {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-
-            .content-section {
-                padding: 30px 0;
-            }
-
-            .ebook-section {
-                padding: 30px 0;
-            }
-        }
-
-        @media (max-width: 480px) {
-            body {
-                padding-top: 90px;
-            }
-
-            .floating-bar {
-                padding: 6px 8px;
-            }
-
-            .floating-bar-text {
-                font-size: 11px;
-            }
-
-            .floating-bar-cta {
-                font-size: 11px;
-                padding: 6px 12px;
-            }
-
-            .badge {
-                font-size: 12px;
-                padding: 8px 15px;
+                align-items: center;
             }
 
             .ebook-item {
-                min-width: 180px;
-                max-width: 220px;
-            }
-
-            .price-box {
-                padding: 15px;
-            }
-
-            .btn {
-                padding: 15px 20px;
-            }
-        }
-
-        /* Otimizações para conexão lenta */
-        img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        /* Reduz animações em dispositivos com preferência por movimento reduzido */
-        @media (prefers-reduced-motion: reduce) {
-            * {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
+                max-width: 100%;
             }
         }
     </style>
@@ -645,7 +596,12 @@
                 <div style="text-align:center" id="kiwify-upsell-FQrOD5V" data-upsell-url="" data-downsell-url="">
                     
                     <button id="kiwify-upsell-trigger-FQrOD5V" style="background-color:#5383ad;padding:12px 16px;cursor:pointer;color:#FFFFFF;font-weight:600;border-radius:4px;border:1px solid #5383ad;font-size:20px; display: none;">Sim, eu aceito essa oferta especial!</button>
-                    <div id="kiwify-upsell-cancel-trigger-FQrOD5V" style="margin-top:1rem;cursor:pointer;font-size:16px;text-decoration:underline;font-family:sans-serif;">Não, eu gostaria de recusar essa oferta</div>
+                    <!-- Botão de Recusa (Visível) -->
+                    <a href="#" id="recusa-visual" class="btn-refuse">
+                        Não, eu gostaria de recusar essa oferta e ir para a área de membros.
+                    </a>
+                    <!-- Gatilho real da Kiwify (Oculto) -->
+                    <div id="kiwify-upsell-cancel-trigger-FQrOD5V" style="display: none;"></div>
                 </div>
                 <script src="https://snippets.kiwify.com/upsell/upsell.min.js"></script>
 
@@ -704,6 +660,15 @@
         </div>
     </section>
 
+    <!-- Mensagem de Sucesso/Recusa -->
+    <div class="container">
+        <div id="recusa-message" class="success-message">
+            <h2>Oferta Recusada.</h2>
+            <p>Sua compra original foi processada com sucesso. Por favor, **verifique seu e-mail** para acessar os detalhes da sua compra e a área de membros.</p>
+            <p style="margin-top: 20px; font-size: 14px;">Obrigado por sua visita!</p>
+        </div>
+    </div>
+	
     <!-- CTA Final (Removido e movido para dentro do price-box) -->
     <!-- Footer -->
     <footer>
@@ -732,11 +697,24 @@
             document.getElementById('kiwify-upsell-trigger-FQrOD5V').click();
         });
 
-        // Adicionando o listener para o botão de recusa
-        document.getElementById('kiwify-upsell-cancel-trigger-FQrOD5V').addEventListener('click', function (e) {
+        // Listener para o botão de recusa visual
+        document.getElementById('recusa-visual').addEventListener('click', function (e) {
             e.preventDefault();
-            // Ação de recusa, se necessário, ou apenas deixa o script Kiwify cuidar
-            // Por padrão, o script Kiwify já deve cuidar do downsell-url
+            
+            // 1. Tenta acionar o gatilho de recusa da Kiwify (para redirecionamento)
+            const kiwifyCancelTrigger = document.getElementById('kiwify-upsell-cancel-trigger-FQrOD5V');
+            if (kiwifyCancelTrigger) {
+                // Se o downsell-url estiver configurado na Kiwify, isso deve redirecionar
+                kiwifyCancelTrigger.click();
+            }
+
+            // 2. Se não houver redirecionamento (downsell-url vazio), exibe a mensagem de verificação de e-mail
+            // Isso garante que o usuário veja a mensagem se o funil não estiver totalmente configurado
+            const mainContent = document.querySelectorAll('header, .hero, .ebook-section, .content-section, footer');
+            mainContent.forEach(el => el.style.display = 'none');
+            
+            document.getElementById('recusa-message').style.display = 'block';
+            window.scrollTo(0, 0); // Rola para o topo para ver a mensagem
         });
 
         // Timer simples
